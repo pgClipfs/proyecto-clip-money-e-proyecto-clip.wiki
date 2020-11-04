@@ -1,1 +1,1 @@
-![Diagrama E-R](https://i.ibb.co/88xkdCY/Diagrama-ER.png)
+![EJ1FM.png](https://s1.imghub.io/EJ1FM.png)
