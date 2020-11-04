@@ -1,0 +1,1 @@
+![Diagrama E-R](https://drive.google.com/file/d/1kxU9wgm_C6AfvSIXqqwZGOx_f4AuSYPJ/view?usp=sharing)
