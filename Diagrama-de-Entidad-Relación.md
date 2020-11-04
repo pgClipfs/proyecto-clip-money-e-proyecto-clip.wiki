@@ -1,1 +1,1 @@
-![Diagrama E-R](https://ibb.co/WKzCPhV)
+![Diagrama E-R](https://i.ibb.co/88xkdCY/Diagrama-ER.png)
