@@ -1,1 +1,1 @@
-![https://imghub.io/i/EitTH](Diagrama de clases)
+![Diagrama de clases](https://imghub.io/i/EitTH)
