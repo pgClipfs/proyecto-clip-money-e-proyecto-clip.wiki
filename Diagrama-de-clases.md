@@ -1,1 +1,1 @@
-![Diagrama de clases](https://imghub.io/i/EitTH)
+![EJ1FM.png](https://s1.imghub.io/EJ1FM.png)
