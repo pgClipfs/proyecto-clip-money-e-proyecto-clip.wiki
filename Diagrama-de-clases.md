@@ -1,0 +1,1 @@
+![https://imghub.io/i/EitTH](Diagrama de clases)
